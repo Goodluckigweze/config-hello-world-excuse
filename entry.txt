@@ -1,1 +1,1 @@
-I needed 400 lines: 312 to silence 47 welcome banners, 63 to stop telemetry, 24 to pin the locale, and 1 to print 'hello world' after config.yaml approved it.
+Sorry, 399 of my 400 lines exist to override the template's greeting.recipients: all-customers, but at 09:00 it won, emailed 'hello world' to 40,000 customers, and our biggest client replied-all 'cancel my contract' before my boss woke up.
