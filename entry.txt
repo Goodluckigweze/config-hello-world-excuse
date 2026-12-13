@@ -1,0 +1,1 @@
+I needed 400 lines: 312 to silence 47 welcome banners, 63 to stop telemetry, 24 to pin the locale, and 1 to print 'hello world' after config.yaml approved it.
